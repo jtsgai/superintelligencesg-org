@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checked_at": "2026-11-28T10:52:51.315Z",
-  "run_url": "https://github.com/jtsgai/superintelligencesg-org/actions/runs/46137226849",
+  "checked_at": "2026-11-29T10:25:15.119Z",
+  "run_url": "https://github.com/jtsgai/superintelligencesg-org/actions/runs/46252197089",
   "notice": "Official source links collected automatically from publisher discovery and cited-source checks. Discovery is not editorial verification; page modification is not publication.",
   "coverage": [
     {
@@ -11,7 +11,7 @@
     },
     {
       "provider": "IMDA",
-      "state": "unavailable",
+      "state": "checked",
       "listed": 0
     },
     {
@@ -68,7 +68,7 @@
       "url": "https://aisingapore.org/",
       "published_at": null,
       "source_updated_at": null,
-      "discovered_at": "2026-11-28T10:52:51.315Z",
+      "discovered_at": "2026-11-29T10:25:15.119Z",
       "status": "cited_source"
     },
     {
