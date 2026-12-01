@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checked_at": "2026-11-30T12:19:20.563Z",
-  "run_url": "https://github.com/jtsgai/superintelligencesg-org/actions/runs/46417459850",
+  "checked_at": "2026-12-01T19:18:12.440Z",
+  "run_url": "https://github.com/jtsgai/superintelligencesg-org/actions/runs/46724715043",
   "notice": "Official source links collected automatically from publisher discovery and cited-source checks. Discovery is not editorial verification; page modification is not publication.",
   "coverage": [
     {
@@ -64,11 +64,11 @@
     },
     {
       "provider": "AI Singapore",
-      "title": "Home - AI Singapore",
-      "url": "https://aisingapore.org/",
+      "title": "100 Experiments - AI Singapore",
+      "url": "https://aisingapore.org/innovation/100e/",
       "published_at": null,
       "source_updated_at": null,
-      "discovered_at": "2026-11-30T12:19:20.563Z",
+      "discovered_at": "2026-12-01T19:18:12.440Z",
       "status": "cited_source"
     },
     {
