@@ -4,6 +4,41 @@
   "provenance": "Moved from the published Change Brief, superintelligencesg-com changelog.html (2026-10-27).",
   "records": [
     {
+      "id": "change-2026-12-01-homepage-signal-symbiosis-physical-ai",
+      "date": "2026-12-01",
+      "label": "Signal update",
+      "title": "Homepage signal: making physical AI work in real places.",
+      "summary": "The homepage signal is updated with MDDI's published opening address at the 25 November 2026 launch of SYMBIOSIS, an AI Living Lab developed by Resorts World Sentosa with support from IMDA and the Singapore Tourism Board. No Navigator references were added or changed.",
+      "tags": [
+        "Official source linked",
+        "Review date visible"
+      ],
+      "links": [
+        {
+          "label": "Read the homepage signal",
+          "url": "https://superintelligencesg.com/#october-signal"
+        },
+        {
+          "label": "Read the MDDI opening address",
+          "url": "https://www.mddi.gov.sg/newsroom/opening-address-by-sms-tan-kiat-how-at-the-launch-of-symbiosis/"
+        }
+      ],
+      "url": "https://superintelligencesg.com/#october-signal",
+      "brief_url": "https://superintelligencesg.com/changelog.html",
+      "source_url": "https://www.mddi.gov.sg/newsroom/opening-address-by-sms-tan-kiat-how-at-the-launch-of-symbiosis/",
+      "evidence": {
+        "status": "source_verified",
+        "source_type": "official_publication",
+        "source_url": "https://www.mddi.gov.sg/newsroom/opening-address-by-sms-tan-kiat-how-at-the-launch-of-symbiosis/",
+        "record_updated_at": "2026-12-01",
+        "checked_at": "2026-12-01",
+        "summary": "MDDI's published opening address at the 25 November 2026 launch of SYMBIOSIS supports the summary."
+      },
+      "checked_at": "2026-12-01",
+      "conclusion": null,
+      "action": null
+    },
+    {
       "id": "change-2026-11-26-homepage-signal-aisg-scam-ready-asean",
       "date": "2026-11-26",
       "label": "Signal update",
