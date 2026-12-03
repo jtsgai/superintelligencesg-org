@@ -4,6 +4,38 @@
   "provenance": "Moved from the Signals block on superintelligencesg-com index.html (2026-10-27).",
   "records": [
     {
+      "id": "signal-2026-12-03-nus-trail-ai-governance-liability",
+      "date": "2026-12-03",
+      "label": "Signals from Singapore · updated 3 December 2026",
+      "title": "Who is liable when AI causes harm?",
+      "summary": "NUS Law's Centre for Technology, Robotics, Artificial Intelligence and the Law (TRAIL) hosts a two-day conference, ‘The Good, the Bad and the Ugly of AI: Governance and Liability’, on 10–11 December 2026 at the Wee Chong Jin Moot Court, NUS Law. Presentations and panel discussions by academics and industry participants will explore AI governance, liability and remedies for damage caused by AI-enabled products and services. The official flyer lists a registration closing date of 4 December 2026.",
+      "sources": [
+        {
+          "label": "NUS Law TRAIL: conference flyer",
+          "url": "https://law.nus.edu.sg/trail/wp-content/uploads/sites/9/2026/10/TRAILAICONF2026_eflyer.pdf"
+        },
+        {
+          "label": "NUS uvents: AI Governance and Liability",
+          "url": "https://uvents.nus.edu.sg/event/trail07"
+        }
+      ],
+      "url": "https://uvents.nus.edu.sg/event/trail07",
+      "source_url": "https://uvents.nus.edu.sg/event/trail07",
+      "evidence": {
+        "status": "source_verified",
+        "source_type": "official_publication",
+        "source_url": "https://uvents.nus.edu.sg/event/trail07",
+        "record_updated_at": "2026-12-03",
+        "checked_at": "2026-12-03",
+        "summary": "The NUS uvents event page supports the dates, venue and conference description; SI verified the registration date against the official flyer.",
+        "history": [{"at": "2026-12-03", "kind": "individual_source_review", "note": "NUS uvents was read on 3 December; SI reports reading the official flyer. The event is upcoming, not a reported outcome."}]
+      },
+      "checked_at": "2026-12-03",
+      "conclusion": null,
+      "action": null,
+      "review_label": null
+    },
+    {
       "id": "signal-2026-12-01-symbiosis-physical-ai-living-lab",
       "date": "2026-12-01",
       "label": "Signals from Singapore · updated 1 December 2026",
