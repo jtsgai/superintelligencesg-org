@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checked_at": "2026-12-03T01:04:05.522Z",
-  "run_url": "https://github.com/jtsgai/superintelligencesg-org/actions/runs/47008395104",
+  "checked_at": "2026-12-04T03:12:35.524Z",
+  "run_url": "https://github.com/jtsgai/superintelligencesg-org/actions/runs/47257406816",
   "notice": "Official source links collected automatically from publisher discovery and cited-source checks. Discovery is not editorial verification; page modification is not publication.",
   "coverage": [
     {
@@ -39,10 +39,10 @@
       "provider": "AI Singapore",
       "title": "AI Singapore Partners ASEAN Foundation to Build a Scam-Ready ASEAN - AI Singapore",
       "url": "https://aisingapore.org/ai-singapore-partners-asean-foundation-to-build-a-scam-ready-asean/",
-      "published_at": "2026-11-24T08:06:19.000Z",
-      "source_updated_at": "2026-11-24T08:06:25.000Z",
-      "discovered_at": "2026-11-24T12:31:06.249Z",
-      "status": "automatically_discovered"
+      "published_at": null,
+      "source_updated_at": null,
+      "discovered_at": "2026-12-04T03:12:35.524Z",
+      "status": "cited_source"
     },
     {
       "provider": "Smart Nation",
@@ -68,7 +68,7 @@
       "url": "https://aisingapore.org/innovation/100e/",
       "published_at": null,
       "source_updated_at": null,
-      "discovered_at": "2026-12-03T01:04:05.522Z",
+      "discovered_at": "2026-12-04T03:12:35.524Z",
       "status": "cited_source"
     },
     {
