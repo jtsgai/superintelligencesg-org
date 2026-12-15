@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checked_at": "2026-12-15T21:42:25.495Z",
-  "run_url": "https://github.com/jtsgai/superintelligencesg-org/actions/runs/49654538315",
+  "checked_at": "2026-12-15T22:08:47.924Z",
+  "run_url": "https://github.com/jtsgai/superintelligencesg-org/actions/runs/49659655745",
   "notice": "Official source links collected automatically from publisher discovery and cited-source checks. Discovery is not editorial verification; page modification is not publication.",
   "coverage": [
     {
@@ -11,13 +11,13 @@
     },
     {
       "provider": "IMDA",
-      "state": "unavailable",
+      "state": "checked",
       "listed": 0
     },
     {
       "provider": "AI Singapore",
-      "state": "checked",
-      "listed": 2
+      "state": "unavailable",
+      "listed": 1
     },
     {
       "provider": "Smart Nation",
@@ -39,10 +39,10 @@
       "provider": "AI Singapore",
       "title": "AI Singapore Partners ASEAN Foundation to Build a Scam-Ready ASEAN - AI Singapore",
       "url": "https://aisingapore.org/ai-singapore-partners-asean-foundation-to-build-a-scam-ready-asean/",
-      "published_at": null,
-      "source_updated_at": null,
-      "discovered_at": "2026-12-15T21:42:25.495Z",
-      "status": "cited_source"
+      "published_at": "2026-11-24T08:06:19.000Z",
+      "source_updated_at": "2026-11-24T08:06:25.000Z",
+      "discovered_at": "2026-11-24T12:31:06.249Z",
+      "status": "automatically_discovered"
     },
     {
       "provider": "Smart Nation",
@@ -63,30 +63,21 @@
       "status": "automatically_discovered"
     },
     {
-      "provider": "AI Singapore",
-      "title": "100 Experiments - AI Singapore",
-      "url": "https://aisingapore.org/innovation/100e/",
-      "published_at": null,
-      "source_updated_at": null,
-      "discovered_at": "2026-12-15T21:42:25.495Z",
-      "status": "cited_source"
-    },
-    {
       "provider": "A*STAR",
-      "title": "ProposalForge Team Wins Top Prize at CFAR Agentic AI Hackathon",
-      "url": "https://www.a-star.edu.sg/cfar/news/features/proposalforge-team-wins-top-prize-at-cfar-agentic-ai-hackathon",
+      "title": "A*STAR IAIC and Future of Finance Institute bridge AI research and real-world financial innovation",
+      "url": "https://www.a-star.edu.sg/iaic/news/press-release/iaic-ffi-bridge-ai-research",
       "published_at": null,
-      "source_updated_at": "2026-12-10T03:44:28.426Z",
-      "discovered_at": "2026-12-11T18:12:46.162Z",
+      "source_updated_at": "2026-12-14T06:57:41.026Z",
+      "discovered_at": "2026-11-23T11:16:17.513Z",
       "status": "automatically_discovered"
     },
     {
       "provider": "A*STAR",
-      "title": "Singapore researchers develop medical AI that explains its diagnoses",
-      "url": "https://www.a-star.edu.sg/iaic/news/press-release/singapore-researchers-develop-medical-ai-that-explains-its-diagnoses",
+      "title": "UOB to deploy A*STAR’s multilingual AI-powered solution to enhance customer engagement across ASEAN",
+      "url": "https://www.a-star.edu.sg/iaic/news/press-release/uob-deploy-multilingual-ai-powered-solution-for-customer-engagement",
       "published_at": null,
-      "source_updated_at": "2026-12-07T13:28:20.993Z",
-      "discovered_at": "2026-12-09T15:29:48.435Z",
+      "source_updated_at": "2026-12-14T06:56:50.871Z",
+      "discovered_at": "2026-11-23T11:16:17.513Z",
       "status": "automatically_discovered"
     }
   ]
