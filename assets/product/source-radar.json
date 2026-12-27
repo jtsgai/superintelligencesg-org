@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checked_at": "2026-12-27T08:50:33.389Z",
-  "run_url": "https://github.com/jtsgai/superintelligencesg-org/actions/runs/52083869141",
+  "checked_at": "2026-12-27T09:26:46.363Z",
+  "run_url": "https://github.com/jtsgai/superintelligencesg-org/actions/runs/52087932539",
   "notice": "Official source links collected automatically from publisher discovery and cited-source checks. Discovery is not editorial verification; page modification is not publication.",
   "coverage": [
     {
@@ -11,7 +11,7 @@
     },
     {
       "provider": "IMDA",
-      "state": "unavailable",
+      "state": "checked",
       "listed": 0
     },
     {
@@ -41,7 +41,7 @@
       "url": "https://aisingapore.org/ai-singapore-partners-asean-foundation-to-build-a-scam-ready-asean/",
       "published_at": null,
       "source_updated_at": null,
-      "discovered_at": "2026-12-27T08:50:33.389Z",
+      "discovered_at": "2026-12-27T09:26:46.363Z",
       "status": "cited_source"
     },
     {
@@ -64,19 +64,19 @@
     },
     {
       "provider": "A*STAR",
-      "title": "A*STAR IAIC and Future of Finance Institute bridge AI research and real-world financial innovation",
-      "url": "https://www.a-star.edu.sg/iaic/news/press-release/iaic-ffi-bridge-ai-research",
+      "title": "Outstanding Paper Award at IEEE Transactions on Artificial Intelligence 2027",
+      "url": "https://www.a-star.edu.sg/cfar/news/features/outstanding-paper-award-at-ieee-transactions-on-artificial-intelligence-2027",
       "published_at": null,
-      "source_updated_at": "2026-12-14T06:57:41.026Z",
-      "discovered_at": "2026-11-23T11:16:17.513Z",
+      "source_updated_at": "2026-12-23T02:01:29.624Z",
+      "discovered_at": "2026-12-27T09:26:46.363Z",
       "status": "automatically_discovered"
     },
     {
       "provider": "A*STAR",
-      "title": "UOB to deploy A*STAR’s multilingual AI-powered solution to enhance customer engagement across ASEAN",
-      "url": "https://www.a-star.edu.sg/iaic/news/press-release/uob-deploy-multilingual-ai-powered-solution-for-customer-engagement",
+      "title": "A*STAR IAIC and Future of Finance Institute bridge AI research and real-world financial innovation",
+      "url": "https://www.a-star.edu.sg/iaic/news/press-release/iaic-ffi-bridge-ai-research",
       "published_at": null,
-      "source_updated_at": "2026-12-14T06:56:50.871Z",
+      "source_updated_at": "2026-12-14T06:57:41.026Z",
       "discovered_at": "2026-11-23T11:16:17.513Z",
       "status": "automatically_discovered"
     }
