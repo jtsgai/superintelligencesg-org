@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checked_at": "2026-12-30T09:21:31.796Z",
-  "run_url": "https://github.com/jtsgai/superintelligencesg-org/actions/runs/52720150200",
+  "checked_at": "2026-12-30T09:53:22.009Z",
+  "run_url": "https://github.com/jtsgai/superintelligencesg-org/actions/runs/52725191741",
   "notice": "Official source links collected automatically from publisher discovery and cited-source checks. Discovery is not editorial verification; page modification is not publication.",
   "coverage": [
     {
@@ -11,7 +11,7 @@
     },
     {
       "provider": "IMDA",
-      "state": "unavailable",
+      "state": "checked",
       "listed": 0
     },
     {
@@ -41,7 +41,7 @@
       "url": "https://aisingapore.org/ai-singapore-partners-asean-foundation-to-build-a-scam-ready-asean/",
       "published_at": null,
       "source_updated_at": null,
-      "discovered_at": "2026-12-30T09:21:31.796Z",
+      "discovered_at": "2026-12-30T09:53:22.009Z",
       "status": "cited_source"
     },
     {
@@ -67,7 +67,7 @@
       "title": "Outstanding Paper Award at IEEE Transactions on Artificial Intelligence 2027",
       "url": "https://www.a-star.edu.sg/cfar/news/features/outstanding-paper-award-at-ieee-transactions-on-artificial-intelligence-2027",
       "published_at": null,
-      "source_updated_at": "2026-12-23T02:01:29.624Z",
+      "source_updated_at": "2026-12-28T09:19:02.776Z",
       "discovered_at": "2026-12-27T09:26:46.363Z",
       "status": "automatically_discovered"
     },
