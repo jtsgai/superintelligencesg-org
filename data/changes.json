@@ -35,7 +35,8 @@
         "summary": "The AWS press release published on EDB's site on 14 December 2026 supports the summary."
       },
       "checked_at": "2026-12-22",
-      "conclusion": null
+      "conclusion": null,
+      "action": null
     },
     {
       "id": "change-2026-12-01-homepage-signal-symbiosis-physical-ai",
