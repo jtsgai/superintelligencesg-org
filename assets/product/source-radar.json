@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checked_at": "2026-12-30T09:53:22.009Z",
-  "run_url": "https://github.com/jtsgai/superintelligencesg-org/actions/runs/52725191741",
+  "checked_at": "2026-12-31T09:27:23.516Z",
+  "run_url": "https://github.com/jtsgai/superintelligencesg-org/actions/runs/52939572119",
   "notice": "Official source links collected automatically from publisher discovery and cited-source checks. Discovery is not editorial verification; page modification is not publication.",
   "coverage": [
     {
@@ -11,7 +11,7 @@
     },
     {
       "provider": "IMDA",
-      "state": "checked",
+      "state": "unavailable",
       "listed": 0
     },
     {
@@ -41,7 +41,7 @@
       "url": "https://aisingapore.org/ai-singapore-partners-asean-foundation-to-build-a-scam-ready-asean/",
       "published_at": null,
       "source_updated_at": null,
-      "discovered_at": "2026-12-30T09:53:22.009Z",
+      "discovered_at": "2026-12-31T09:27:23.516Z",
       "status": "cited_source"
     },
     {
