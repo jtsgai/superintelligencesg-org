@@ -4,6 +4,39 @@
   "provenance": "Moved from the Signals block on superintelligencesg-com index.html (2026-10-27).",
   "records": [
     {
+      "id": "signal-2026-12-14-aws-edb-proposed-100mw-data-centre-mou",
+      "date": "2026-12-14",
+      "label": "Signals from Singapore · updated 22 December 2026",
+      "title": "Proposed new data centre capacity for cloud and AI services",
+      "summary": "Amazon Web Services (AWS) and the Singapore Economic Development Board (EDB) have signed a Memorandum of Understanding for the proposed allocation of 100 megawatts (MW) of additional data centre capacity to AWS in Singapore, and are working to finalise the terms of the allocation. The AWS press release published on EDB's site says the additional capacity will serve demand for cloud and AI services from Singapore businesses, public sector agencies and companies serving the region. Under the MOU, AWS and EDB will also explore ways to accelerate AI adoption, grow Singapore's AI ecosystem and develop AI talent in support of the National AI Missions. The allocation is proposed; terms are not final.",
+      "sources": [
+        {
+          "label": "AWS press release on EDB: AWS and EDB sign MOU on proposed 100MW of new data centre capacity (14 Dec 2026)",
+          "url": "https://www.edb.gov.sg/en/news-and-insights/aws-and-edb-sign-memorandum-of-understanding-on-proposed-100mw-of-new-data-centre-capacity-in-singapore"
+        }
+      ],
+      "url": "https://www.edb.gov.sg/en/news-and-insights/aws-and-edb-sign-memorandum-of-understanding-on-proposed-100mw-of-new-data-centre-capacity-in-singapore",
+      "source_url": "https://www.edb.gov.sg/en/news-and-insights/aws-and-edb-sign-memorandum-of-understanding-on-proposed-100mw-of-new-data-centre-capacity-in-singapore",
+      "evidence": {
+        "status": "source_verified",
+        "source_type": "official_publication",
+        "source_url": "https://www.edb.gov.sg/en/news-and-insights/aws-and-edb-sign-memorandum-of-understanding-on-proposed-100mw-of-new-data-centre-capacity-in-singapore",
+        "record_updated_at": "2026-12-22",
+        "checked_at": "2026-12-22",
+        "summary": "The EDB-hosted page, marked as a press release issued by AWS and dated 14 December 2026, supports the MOU, the proposed 100MW allocation, terms still being finalised, and the National AI Missions cooperation scope.",
+        "history": [
+          {
+            "at": "2026-12-22",
+            "kind": "individual_source_review",
+            "note": "The EDB-hosted AWS press release was re-read on 22 December 2026. The allocation is proposed and its terms are being finalised; no capacity is reported as approved or built. AWS investment, GDP and jobs figures in the release are not used here."
+          }
+        ]
+      },
+      "checked_at": "2026-12-22",
+      "conclusion": null,
+      "action": null
+    },
+    {
       "id": "signal-2026-12-03-nus-trail-ai-governance-liability",
       "date": "2026-12-03",
       "label": "Signals from Singapore · updated 3 December 2026",

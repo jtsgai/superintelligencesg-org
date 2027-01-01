@@ -4,6 +4,40 @@
   "provenance": "Moved from the published Change Brief, superintelligencesg-com changelog.html (2026-10-27).",
   "records": [
     {
+      "id": "change-2026-12-22-homepage-signal-aws-edb-data-centre-mou",
+      "date": "2026-12-22",
+      "label": "Signal update",
+      "title": "Homepage signal: adding compute for AI, on proposed terms.",
+      "summary": "The homepage signal is updated with the AWS press release published on EDB's site on 14 December 2026 about an MOU for a proposed 100MW allocation of additional data centre capacity to AWS in Singapore. No Navigator references were added or changed.",
+      "tags": [
+        "Official source linked",
+        "Review date visible"
+      ],
+      "links": [
+        {
+          "label": "Read the homepage signal",
+          "url": "https://superintelligencesg.com/#october-signal"
+        },
+        {
+          "label": "Read the AWS press release on EDB",
+          "url": "https://www.edb.gov.sg/en/news-and-insights/aws-and-edb-sign-memorandum-of-understanding-on-proposed-100mw-of-new-data-centre-capacity-in-singapore"
+        }
+      ],
+      "url": "https://superintelligencesg.com/#october-signal",
+      "brief_url": "https://superintelligencesg.com/changelog.html",
+      "source_url": "https://www.edb.gov.sg/en/news-and-insights/aws-and-edb-sign-memorandum-of-understanding-on-proposed-100mw-of-new-data-centre-capacity-in-singapore",
+      "evidence": {
+        "status": "source_verified",
+        "source_type": "official_publication",
+        "source_url": "https://www.edb.gov.sg/en/news-and-insights/aws-and-edb-sign-memorandum-of-understanding-on-proposed-100mw-of-new-data-centre-capacity-in-singapore",
+        "record_updated_at": "2026-12-22",
+        "checked_at": "2026-12-22",
+        "summary": "The AWS press release published on EDB's site on 14 December 2026 supports the summary."
+      },
+      "checked_at": "2026-12-22",
+      "conclusion": null
+    },
+    {
       "id": "change-2026-12-01-homepage-signal-symbiosis-physical-ai",
       "date": "2026-12-01",
       "label": "Signal update",
